@@ -1,35 +1,37 @@
-import autoRenter from "../assets/images/auto-renter.png";
-import bakery from "../assets/images/bakery-website.png";
+import autoRenter from "../assets/images/auto-renter.webp";
+import bakery from "../assets/images/bakery-website.webp";
 import certificateGenerator from "../assets/images/certificate-generator.png";
-import weatherApp from "../assets/images/weather-app.png";
+import weatherApp from "../assets/images/weather-app.webp";
 import volunteerManagements from "../assets/images/volunteer-managements.png";
+
 const projects = [
   {
     id: 1,
     title: "Auto Renter",
     type: "Full Stack",
-    description: "Full Stack ecommerce app",
+    description: "Full-stack car rental management system",
     tech: ["Laravel", "Tailwind"],
     pic: autoRenter,
     features: [
-      "Full stack application flow",
+      "Full-stack application flow",
       "Responsive customer-facing interface",
       "Tailwind-based UI system",
     ],
     challenges: [
       "Keeping frontend screens aligned with backend data needs",
-      "Designing a clear flow for a multi-step product experience",
+      "Designing a clear flow for a multi-step rental experience",
     ],
     learned: [
       "How to structure Laravel and Tailwind together in a production-style app",
-      "How small interface decisions affect completion speed",
+      "How small interface decisions affect user experience",
     ],
   },
+
   {
     id: 2,
     title: "Bakery Website",
-    type: "HTML / css / JS",
-    description: "Bakery store website with modern design",
+    type: "HTML / CSS / JS",
+    description: "Modern and responsive bakery storefront website",
     tech: ["HTML", "CSS", "JavaScript"],
     pic: bakery,
     liveDemo: "https://000sms000.github.io/bakery-website/",
@@ -47,11 +49,35 @@ const projects = [
       "How spacing and typography shape a brand-focused page",
     ],
   },
+
   {
     id: 3,
+    title: "WEATHER APP",
+    type: "API / Node.js",
+    description: "Weather application powered by the OpenWeather API",
+    tech: ["HTML", "CSS", "JavaScript", "Node.js", "API"],
+    pic: weatherApp,
+    liveDemo: "https://weather-xwda.onrender.com/",
+    features: [
+      "API-powered weather lookup",
+      "Real-time weather data",
+      "City-based weather search",
+    ],
+    challenges: [
+      "Handling external API requests and responses",
+      "Managing API errors and missing city input",
+    ],
+    learned: [
+      "How to build and consume a REST API",
+      "How to securely handle API keys using environment variables",
+    ],
+  },
+
+  {
+    id: 4,
     title: "CERTIFICATE GENERATOR",
     type: "MERN Stack",
-    description: "Application for generating certificates",
+    description: "Web application for creating and managing certificates",
     tech: ["React", "MongoDB", "Node.js"],
     pic: certificateGenerator,
     features: [
@@ -68,47 +94,28 @@ const projects = [
       "How output-focused apps benefit from predictable validation",
     ],
   },
-  {
-    id: 4,
-    title: "WEATHER APP",
-    type: "API / React",
-    description: "Weather app using API",
-    tech: ["React", "API"],
-    pic: weatherApp,
-    liveDemo: "https://weather-xwda.onrender.com/",
-    features: [
-      "API-powered weather lookup",
-      "React state-driven UI",
-      "Compact forecast display",
-    ],
-    challenges: [
-      "Handling external API responses clearly",
-      "Presenting changing weather data in a small interface",
-    ],
-    learned: [
-      "How to manage loading and result states around an API",
-      "How data shape influences component structure",
-    ],
-  },
+
   {
     id: 5,
-    title: "VOLUNTEER MANAGEMENTS",
-    type: "TMDB API",
-    description: "Movie browsing platform",
-    tech: ["React", "API"],
+    title: "VOLUNTEER MANAGEMENT",
+    type: "Full Stack",
+    description:
+      "Volunteer management system for organizing volunteers, workplaces, and tasks",
+    tech: ["Laravel", "Livewire", "MySQL", "Tailwind"],
     pic: volunteerManagements,
     features: [
-      "API content browsing interface",
-      "Card-based discovery layout",
-      "React component structure",
+      "Volunteer management",
+      "Workplace and task management",
+      "Volunteer task assignment",
+      "Admin dashboard",
     ],
     challenges: [
-      "Organizing API-driven content for quick scanning",
-      "Keeping repeated cards consistent across states",
+      "Managing relationships between volunteers, workplaces, and tasks",
+      "Designing an efficient workflow for task assignments",
     ],
     learned: [
-      "How reusable cards simplify content-heavy interfaces",
-      "How to make API data feel fast and browsable",
+      "How to build a complete management system with Laravel and Livewire",
+      "How to design database relationships for a real-world application",
     ],
   },
 ];

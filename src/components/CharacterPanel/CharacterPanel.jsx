@@ -1,4 +1,4 @@
-import character from "../../assets/images/character.png";
+import character from "../../assets/images/character.webp";
 import hud from "../../assets/svg/hud.svg";
 import ScrollIndicator from "../ScrollIndicator";
 
