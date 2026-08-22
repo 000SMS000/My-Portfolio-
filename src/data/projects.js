@@ -32,6 +32,7 @@ const projects = [
     description: "Bakery store website with modern design",
     tech: ["HTML", "CSS", "JavaScript"],
     pic: bakery,
+    liveDemo: "https://000sms000.github.io/bakery-website/",
     features: [
       "Modern storefront presentation",
       "Responsive page sections",
@@ -74,6 +75,7 @@ const projects = [
     description: "Weather app using API",
     tech: ["React", "API"],
     pic: weatherApp,
+    liveDemo: "https://weather-xwda.onrender.com/",
     features: [
       "API-powered weather lookup",
       "React state-driven UI",

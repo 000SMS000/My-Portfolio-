@@ -89,9 +89,9 @@ export default function MissionSection({ onNavigate }) {
                     </div>
 
                     {/* Play Button */}
-                    {isCenter && (
+                    {isCenter && project.liveDemo && (
                       <button
-                        onClick={() => onNavigate("/projects")}
+                        onClick={() => window.open(project.liveDemo, "_blank")}
                         className="px-4 py-2 mt-4 text-sm font-bold tracking-wider text-black uppercase transition bg-green-600 rounded hover:bg-green-500"
                       >
                         View
