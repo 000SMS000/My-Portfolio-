@@ -12,6 +12,7 @@ const projects = [
     description: "Full-stack car rental management system",
     tech: ["Laravel", "Tailwind"],
     pic: autoRenter,
+    liveDemo: "https://auto-renter-demo.onrender.com",
     features: [
       "Full-stack application flow",
       "Responsive customer-facing interface",
