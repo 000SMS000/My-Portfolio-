@@ -3,6 +3,7 @@ import bakery from "../assets/images/bakery-website.webp";
 import certificateGenerator from "../assets/images/certificate-generator.png";
 import weatherApp from "../assets/images/weather-app.webp";
 import volunteerManagements from "../assets/images/volunteer-managements.png";
+import examBooking from "../assets/images/exam-booking.webp";
 
 const projects = [
   {
@@ -117,6 +118,30 @@ const projects = [
     learned: [
       "How to build a complete management system with Laravel and Livewire",
       "How to design database relationships for a real-world application",
+    ],
+  },
+    {
+    id: 6,
+    title: "Exam Booking System",
+    type: "Full Stack",
+    description:
+      "Full-stack exam booking and management system",
+    tech: ["Laravel", "Filament", "PostgreSQL", "Tailwind"],
+    pic: examBooking,
+    liveDemo: "https://exam-booking-bedz.onrender.com",
+    features: [
+      "Exam booking and request management",
+      "Role-based permissions and authentication",
+      "Course and center management",
+      "Responsive Filament admin dashboard",
+    ],
+    challenges: [
+      "Managing relationships between exams, courses, centers, and users",
+      "Designing a clear workflow for exam requests and approvals",
+    ],
+    learned: [
+      "How to build a complete management system with Laravel and Filament",
+      "How to work with PostgreSQL in a production environment",
     ],
   },
 ];
