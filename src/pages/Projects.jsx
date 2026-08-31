@@ -68,17 +68,41 @@ function ProjectDetails({ project, onClose }) {
         </div>
 
         <div className="grid gap-6 p-4 sm:p-6 lg:grid-cols-[1.1fr_0.9fr]">
-          <img
-            src={project.pic}
-            alt={`${project.title} project screenshot`}
-            className="object-cover w-full border rounded-lg aspect-video border-slate-800 bg-slate-950"
-          />
+          {project.liveDemo ? (
+            <a
+              href={project.liveDemo}
+              target="_blank"
+              rel="noreferrer"
+              className="relative block overflow-hidden border-b border-slate-800 group"
+              aria-label={`Open ${project.title} live demo`}
+            >
+              <img
+                src={project.pic}
+                alt={`${project.title} project screenshot`}
+                className="object-cover w-full transition duration-300 h-52 bg-slate-950 group-hover:scale-105 group-hover:opacity-80"
+              />
+
+              <div className="absolute inset-0 flex items-center justify-center transition opacity-0 pointer-events-none group-hover:opacity-100">
+                <span className="px-4 py-2 text-xs font-bold tracking-wider text-green-400 uppercase border border-green-400 rounded bg-black/80">
+                  Open Live Demo
+                </span>
+              </div>
+            </a>
+          ) : (
+            <img
+              src={project.pic}
+              alt={`${project.title} project screenshot`}
+              className="object-cover w-full border-b h-52 border-slate-800 bg-slate-950"
+            />
+          )}
 
           <div>
             <p className="text-sm font-bold tracking-widest text-green-400 uppercase">
               {project.type}
             </p>
-            <p className="mt-4 text-sm leading-7 text-gray-300">{project.description}</p>
+            <p className="mt-4 text-sm leading-7 text-gray-300">
+              {project.description}
+            </p>
 
             <div className="flex flex-wrap gap-2 mt-5">
               {project.tech.map((tech) => (
@@ -92,7 +116,7 @@ function ProjectDetails({ project, onClose }) {
             </div>
 
             <div className="flex flex-wrap gap-3 mt-6">
-              <ProjectButton href={project.liveUrl} variant="solid">
+              <ProjectButton href={project.liveDemo} variant="solid">
                 <FaExternalLinkAlt aria-hidden="true" /> Live Demo
               </ProjectButton>
               <ProjectButton href={project.githubUrl}>
@@ -140,7 +164,9 @@ export default function Projects() {
               <p className="mt-2 text-xs font-bold tracking-wider text-green-400 uppercase">
                 {project.type}
               </p>
-              <p className="mt-4 text-sm leading-6 text-gray-400">{project.description}</p>
+              <p className="mt-4 text-sm leading-6 text-gray-400">
+                {project.description}
+              </p>
 
               <div className="flex flex-wrap gap-2 mt-5">
                 {project.tech.map((tech) => (
