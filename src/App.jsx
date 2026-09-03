@@ -26,19 +26,21 @@ function getCurrentPath() {
 function Home({ onNavigate }) {
   return (
     <>
-      <div className="px-4 py-8 mx-auto sm:px-6 max-w-7xl">
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
-          <div className="lg:col-span-3">
+      <div className="px-4 py-6 mx-auto max-w-7xl sm:px-6 sm:py-8 lg:px-8">
+        <div className="grid grid-cols-1 gap-5 lg:grid-cols-12 lg:gap-6">
+
+          <div className="order-2 lg:order-1 lg:col-span-3">
             <StatsPanel />
           </div>
 
-          <div className="lg:col-span-6">
+          <div className="order-1 lg:order-2 lg:col-span-6">
             <CharacterPanel />
           </div>
 
-          <div className="lg:col-span-3">
+          <div className="order-3 lg:col-span-3">
             <ProfilePanel />
           </div>
+
         </div>
       </div>
 

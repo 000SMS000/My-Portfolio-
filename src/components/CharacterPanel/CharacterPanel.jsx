@@ -4,24 +4,70 @@ import ScrollIndicator from "../ScrollIndicator";
 
 export default function CharacterPanel() {
   return (
-    <section className="panel h-[720px] relative overflow-hidden">
+    <section className="character-panel relative isolate overflow-hidden rounded-2xl border border-slate-800/80 bg-[#0B1118]/70">
+      
+      {/* Glow */}
+      <div className="character-panel__glow" aria-hidden="true" />
 
       <div className="relative z-10 flex flex-col items-center h-full">
-        <div className="pt-8 text-center">
-          <h1 className="text-4xl font-black tracking-[0.18em] text-white drop-shadow-lg sm:text-5xl lg:text-6xl lg:tracking-widest">MAHMOUD</h1>
-          <p className="mt-1 text-xl font-bold tracking-wider text-green-400">FULL STACK DEVELOPER</p>
-          <p className="max-w-sm mt-3 text-sm leading-relaxed text-gray-300">
-            I build modern, responsive and scalable web applications with clean code and great user experience.
+
+        {/* Intro */}
+        <div className="text-center character-panel__intro">
+
+          <p className="mb-2 text-[10px] font-semibold uppercase tracking-[0.35em] text-green-400/70 sm:text-xs">
+            Web Developer // Portfolio
           </p>
+
+          <h1 className="text-[clamp(2.5rem,8vw,4rem)] font-black leading-none tracking-[0.16em] text-white drop-shadow-lg sm:tracking-[0.2em]">
+            MAHMOUD
+          </h1>
+
+          <p className="mt-2 text-[clamp(1rem,3vw,1.35rem)] font-bold tracking-[0.14em] text-green-400">
+            FULL STACK DEVELOPER
+          </p>
+
+          <p className="max-w-xl px-5 mx-auto mt-4 text-sm leading-6 text-slate-300 sm:text-base">
+            I build modern, responsive and scalable web applications with clean
+            code and great user experience.
+          </p>
+
         </div>
 
-        <img src={character} className="absolute h-[420px] object-contain" style={{bottom: '80px'}} />
+        {/* Character area */}
+        <div
+          className="character-panel__viewport"
+          aria-hidden="true"
+        >
+          <div className="character-panel__ring character-panel__ring--outer" />
+          <div className="character-panel__ring character-panel__ring--middle" />
+          <div className="character-panel__ring character-panel__ring--inner" />
 
-        <img src={hud} alt="" className="absolute bottom-0 w-full opacity-80" />
+          <img
+            src={character}
+            alt=""
+            className="character-panel__character"
+          />
+        </div>
 
-        <div className="absolute left-0 right-0 flex justify-center bottom-2">
+        {/* HUD */}
+        <img
+          src={hud}
+          alt=""
+          className="character-panel__hud"
+          aria-hidden="true"
+        />
+
+        {/* Availability */}
+        <div className="character-panel__status" aria-hidden="true">
+          <span className="character-panel__status-dot" />
+          <span>AVAILABLE FOR WORK</span>
+        </div>
+
+        {/* Scroll */}
+        <div className="absolute left-0 right-0 flex justify-center bottom-3">
           <ScrollIndicator />
         </div>
+
       </div>
     </section>
   );
