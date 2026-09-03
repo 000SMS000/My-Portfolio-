@@ -1,5 +1,4 @@
 import character from "../../assets/images/character.webp";
-import hud from "../../assets/svg/hud.svg";
 import ScrollIndicator from "../ScrollIndicator";
 
 export default function CharacterPanel() {
@@ -49,19 +48,7 @@ export default function CharacterPanel() {
           />
         </div>
 
-        {/* HUD */}
-        <img
-          src={hud}
-          alt=""
-          className="character-panel__hud"
-          aria-hidden="true"
-        />
 
-        {/* Availability */}
-        <div className="character-panel__status" aria-hidden="true">
-          <span className="character-panel__status-dot" />
-          <span>AVAILABLE FOR WORK</span>
-        </div>
 
         {/* Scroll */}
         <div className="absolute left-0 right-0 flex justify-center bottom-3">
