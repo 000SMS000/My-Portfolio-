@@ -9,6 +9,50 @@ import siraj from "../assets/images/siraj.webp";
 const projects = [
   {
     id: 1,
+    title: "Auto Renter",
+    type: "Full Stack",
+    description: "Full-stack car rental management system",
+    tech: ["Laravel", "Tailwind"],
+    pic: autoRenter,
+    liveDemo: "https://auto-renter-demo.onrender.com",
+    features: [
+      "Full-stack application flow",
+      "Responsive customer-facing interface",
+      "Tailwind-based UI system",
+    ],
+    challenges: [
+      "Keeping frontend screens aligned with backend data needs",
+      "Designing a clear flow for a multi-step rental experience",
+    ],
+    learned: [
+      "How to structure Laravel and Tailwind together in a production-style app",
+      "How small interface decisions affect user experience",
+    ],
+  },
+  {
+    id: 2,
+    title: "Bakery Website",
+    type: "HTML / CSS / JS",
+    description: "Modern and responsive bakery storefront website",
+    tech: ["HTML", "CSS", "JavaScript"],
+    pic: bakery,
+    liveDemo: "https://000sms000.github.io/bakery-website/",
+    features: [
+      "Modern storefront presentation",
+      "Responsive page sections",
+      "Interactive JavaScript enhancements",
+    ],
+    challenges: [
+      "Balancing visual style with readability",
+      "Keeping the page lightweight without a framework",
+    ],
+    learned: [
+      "How to build polished static interfaces with core web technologies",
+      "How spacing and typography shape a brand-focused page",
+    ],
+  },
+  {
+    id: 3,
     title: "Siraj - Quran Companion",
     type: "Full Stack",
     description:
@@ -35,50 +79,6 @@ const projects = [
       "How to integrate external APIs for Quran content and recitations",
       "How to manage audio playback and application state in React",
       "How to configure production deployment and database connections",
-    ],
-  },
-  {
-    id: 2,
-    title: "Auto Renter",
-    type: "Full Stack",
-    description: "Full-stack car rental management system",
-    tech: ["Laravel", "Tailwind"],
-    pic: autoRenter,
-    liveDemo: "https://auto-renter-demo.onrender.com",
-    features: [
-      "Full-stack application flow",
-      "Responsive customer-facing interface",
-      "Tailwind-based UI system",
-    ],
-    challenges: [
-      "Keeping frontend screens aligned with backend data needs",
-      "Designing a clear flow for a multi-step rental experience",
-    ],
-    learned: [
-      "How to structure Laravel and Tailwind together in a production-style app",
-      "How small interface decisions affect user experience",
-    ],
-  },
-  {
-    id: 3,
-    title: "Bakery Website",
-    type: "HTML / CSS / JS",
-    description: "Modern and responsive bakery storefront website",
-    tech: ["HTML", "CSS", "JavaScript"],
-    pic: bakery,
-    liveDemo: "https://000sms000.github.io/bakery-website/",
-    features: [
-      "Modern storefront presentation",
-      "Responsive page sections",
-      "Interactive JavaScript enhancements",
-    ],
-    challenges: [
-      "Balancing visual style with readability",
-      "Keeping the page lightweight without a framework",
-    ],
-    learned: [
-      "How to build polished static interfaces with core web technologies",
-      "How spacing and typography shape a brand-focused page",
     ],
   },
 
