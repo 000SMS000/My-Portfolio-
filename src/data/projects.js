@@ -4,10 +4,41 @@ import certificateGenerator from "../assets/images/certificate-generator.png";
 import weatherApp from "../assets/images/weather-app.webp";
 import volunteerManagements from "../assets/images/volunteer-managements.png";
 import examBooking from "../assets/images/exam-booking.webp";
+import siraj from "../assets/images/siraj.webp";
 
 const projects = [
   {
     id: 1,
+    title: "Siraj - Quran Companion",
+    type: "Full Stack",
+    description:
+      "Full-stack Quran companion platform for reading, listening to recitations, exploring translations and tafsir, and bookmarking verses",
+    tech: ["Laravel", "React", "Vite", "Tailwind", "MySQL"],
+    pic: siraj,
+    liveDemo: "https://siraj-frontend-mzfh.onrender.com",
+    features: [
+      "Browse Surahs and read Quran verses with translations",
+      "Listen to Quran recitations with selectable reciters",
+      "Explore Arabic and English translations and Mukhtasar Tafsir",
+      "Search Quran verses by words or phrases",
+      "Save and manage bookmarked verses without creating an account",
+      "Customize language, appearance, and Quran reading fonts",
+    ],
+    challenges: [
+      "Integrating Quran APIs and handling Quran text, translations, and tafsir",
+      "Building a reliable audio player with playback controls and verse synchronization",
+      "Managing guest bookmarks without requiring user authentication",
+      "Deploying the Laravel backend and React frontend in a production environment",
+    ],
+    learned: [
+      "How to build and deploy a full-stack application using Laravel and React",
+      "How to integrate external APIs for Quran content and recitations",
+      "How to manage audio playback and application state in React",
+      "How to configure production deployment and database connections",
+    ],
+  },
+  {
+    id: 2,
     title: "Auto Renter",
     type: "Full Stack",
     description: "Full-stack car rental management system",
@@ -28,9 +59,8 @@ const projects = [
       "How small interface decisions affect user experience",
     ],
   },
-
   {
-    id: 2,
+    id: 3,
     title: "Bakery Website",
     type: "HTML / CSS / JS",
     description: "Modern and responsive bakery storefront website",
@@ -53,7 +83,7 @@ const projects = [
   },
 
   {
-    id: 3,
+    id: 4,
     title: "WEATHER APP",
     type: "API / Node.js",
     description: "Weather application powered by the OpenWeather API",
@@ -76,7 +106,7 @@ const projects = [
   },
 
   {
-    id: 4,
+    id: 5,
     title: "CERTIFICATE GENERATOR",
     type: "MERN Stack",
     description: "Web application for creating and managing certificates",
@@ -98,7 +128,7 @@ const projects = [
   },
 
   {
-    id: 5,
+    id: 6,
     title: "VOLUNTEER MANAGEMENT",
     type: "Full Stack",
     description:
@@ -120,12 +150,11 @@ const projects = [
       "How to design database relationships for a real-world application",
     ],
   },
-    {
-    id: 6,
+  {
+    id: 7,
     title: "Exam Booking System",
     type: "Full Stack",
-    description:
-      "Full-stack exam booking and management system",
+    description: "Full-stack exam booking and management system",
     tech: ["Laravel", "Filament", "PostgreSQL", "Tailwind"],
     pic: examBooking,
     liveDemo: "https://exam-booking-bedz.onrender.com",
